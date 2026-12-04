@@ -1,2 +1,3 @@
 # glowbeauty_bandit
-overthewire task 0-10
+bandit level 0-10 for glowbeauty salon
+run ssh command in linux to login to the server "overthewire" to solve next levels
