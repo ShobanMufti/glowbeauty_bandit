@@ -1,6 +1,6 @@
 Level 2
 --------------------
-The password for the next level is stored in a file called - located in the home directory
+The password for the user bandit2 is stored in a file called - located in the home directory
 
 login as bandit1
 
