@@ -1,6 +1,6 @@
 Level 9
 -----------------------------------
-The password for the next level is stored in the file data.txt and is the only line of text that occurs only once
+The password for the user bandit9 is stored in the file data.txt and is the only line of text that occurs only once
 
 login as bandit8
 
