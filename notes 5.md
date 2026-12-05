@@ -1,8 +1,8 @@
 Level 5
 --------------------
-login as user bandit4
+The password for the next level is stored in the only human-readable file in the inhere directory
 
-the password is stored in one of the file inthe inhere directory
+login as user bandit4
 
 go to inhere directory using cd command
 
