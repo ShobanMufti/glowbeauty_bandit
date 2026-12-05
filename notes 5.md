@@ -1,6 +1,6 @@
 Level 5
 --------------------
-The password for the next level is stored in the only human-readable file in the inhere directory
+The password for the user bandit5 is stored in the only human-readable file in the inhere directory
 
 login as user bandit4
 
