@@ -1,8 +1,8 @@
 Level 6
 -------------------------------
-login as user bandit5
-
 the password is stored is somewhere under inhere directory having following properties ; human-readable, 1033 bytes in size, not executable
+
+login as user bandit5
 
 run ls in inhere directory to show files
 
