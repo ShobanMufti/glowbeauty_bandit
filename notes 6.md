@@ -2,6 +2,10 @@ Level 6
 -------------------------------
 login as user bandit5
 
-the password is stored is somewhere on server having following properties ; owned by user bandit7, owned by group bandit6, 33 bytes in size
+the password is stored is somewhere under inhere directory having following properties ; human-readable, 1033 bytes in size, not executable
 
-run find command using different parameters (find / user=bandit7 group=bandit6 size=33c)
+run ls in inhere directory to show files
+
+run find command using parameter type and size (find . -type f -size 1033c)
+
+the run cat command for the given file to show password for next level.
