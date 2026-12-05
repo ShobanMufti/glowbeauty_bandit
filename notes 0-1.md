@@ -1,4 +1,4 @@
-Level 0-1
+Level 0
 --------------------------------------------------------------------------
 run ssh cmd in linux for user bandit0 having password bandit0 at port 2220.
 
