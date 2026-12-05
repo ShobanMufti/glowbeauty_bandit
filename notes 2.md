@@ -1,4 +1,4 @@
-Level 1-2
+Level 2
 --------------------
 login as bandit1
 
