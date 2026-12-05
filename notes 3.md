@@ -1,8 +1,8 @@
 Level 3
 -----------------------
-login as bandit2
-
 the password is stored in a file --spaces in this filename--
+
+login as bandit2
 
 type ls cmd in home directory
 
