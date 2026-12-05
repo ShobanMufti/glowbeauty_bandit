@@ -1,5 +1,7 @@
 Level 1
 -----------------------------------------------------------
+The password for the next level is stored in a file called readme located in the home directory
+
 once login as user bandit0
 
 run pwd command (where you are)
