@@ -1,6 +1,6 @@
 Level 6
 -------------------------------
-the password is stored is somewhere under inhere directory having following properties ; human-readable, 1033 bytes in size, not executable
+the password is stored for the user bandit6 is somewhere under inhere directory having following properties ; human-readable, 1033 bytes in size, not executable
 
 login as user bandit5
 
