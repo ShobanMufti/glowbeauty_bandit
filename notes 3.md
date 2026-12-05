@@ -1,6 +1,6 @@
 Level 3
 -----------------------
-the password is stored in a file --spaces in this filename--
+the password for the user bandit3 is stored in a file --spaces in this filename--
 
 login as bandit2
 
