@@ -1,5 +1,7 @@
 Level 2
 --------------------
+The password for the next level is stored in a file called - located in the home directory
+
 login as bandit1
 
 type ls command to dhow the files in home directory
