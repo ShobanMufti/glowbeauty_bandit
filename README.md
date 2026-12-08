@@ -5,6 +5,10 @@ solve bandit level 0-10 for glowbeauty salon
 
 open *Kali Linux Terminal* 
 
-run ssh command in linux with host bandit.labs.overthewire.org, on port 2220
+login as user bandit0
 
-login as user bandit0 with a password bandit0 to continue the next levels
+run ssh command in linux with host bandit0.labs.overthewire.org, on port 2220
+
+ssh bandit0.labs.overthewire.org -p 2220
+
+type password bandit0 to continue the next levels
