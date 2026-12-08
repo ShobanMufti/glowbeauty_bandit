@@ -6,7 +6,9 @@ login as user bandit1
 
 type ls command to show the files in home directory
 
-the password is stored in file named -
+the password is stored in file named - . 
+
+for example if a salon file name is similar like "face-lotion" or "hand wash" etc then use this following command
 
 run cat cmd using ./ like cat ./-
 
