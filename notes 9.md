@@ -4,6 +4,12 @@ The password for the user bandit9 is stored in the file data.txt and is the only
 
 login as bandit8
 
-run command "sort" for the "data.txt" like sort data.txt | uniq -u
+run command "sort" for the file "data.txt" like sort data.txt | uniq -u
 
-sort will group the identical lines from data.txt file and uniq filters only unique line and also -u will print  only once
+sort command is used to group the identical lines from data.txt file
+
+And uniq filters only unique lines from the sorted lines or text,
+
+and also -u argument will print the line only once
+
+copy the password for the next level
