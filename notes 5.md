@@ -4,7 +4,7 @@ The password for the user bandit5 is stored in the only human-readable file in t
 
 login as user bandit4
 
-go to inhere directory using cd command
+go to inhere directory using cd command (cd means change directory)
 
 then show files using ls command
 
