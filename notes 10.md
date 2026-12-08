@@ -2,6 +2,12 @@ The password for the user bandit10 is stored in the file data.txt in one of the 
 
 login as user bandit9
 
+type ls command to show the file
+
 run command strings data.txt | grep "="
 
-copy the clean text passwords 
+strings data.txt scans the file data, txt and print out character sequences
+
+and grep "=" to filter for key-value pairs
+
+copy the clean text passwords
