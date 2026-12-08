@@ -4,6 +4,10 @@ The password for the bandit8 is stored in the file data.txt next to the word mil
 
 login as user bandit 7
 
-run command grep millionth data.txt (it takes only millionth from data.txt file)
+type ls command to show the files
 
-copy the password
+run command grep millionth data.txt
+
+grep is used to search for the text for the given string millionth in a file data.txt
+
+copy the password for the next level
